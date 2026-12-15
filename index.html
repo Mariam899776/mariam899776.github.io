@@ -1,4 +1,10 @@
 <!doctype html>
+<!--
+  Mariam Shebl portfolio. One hand-written file: the styles and the script are inline,
+  and the screenshots are embedded so the page loads with no extra requests.
+  The project cards are plain HTML under the WORK section. Each filter button has a
+  data-filter value, and the script below shows the cards that carry a matching tag.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -944,7 +950,10 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding:26px 0 34px}
 </section>
 
 </main>
-<script>(function () {
+<script>
+// The only script on the page. It handles the category filters, the scroll reveals and
+// the small bits of interaction in the header. Nothing here fetches anything.
+(function () {
   var doc = document, root = doc.documentElement;
 
   /* ---------- scroll progress + nav state ---------- */
